@@ -4,13 +4,13 @@ Here we store public information that doesn't fit into the readme, such as featu
 
 - [x] Project Build System.
 - [x] Basic OpenGL setup with GLEW and GLFW.
-- [ ] Perlin Noise implementation.
-- [ ] 2D implementation of Curl Noise.
-- [ ] 3D implementation of Curl Noise.
-- [ ] Particle System on CPU.
-- [ ] Particle System on GPU.
+- [ ] Perlin noise implementation.
+- [ ] 2D implementation of Curl noise.
+- [ ] 3D implementation of Curl noise.
+- [ ] Particle system.
+- [ ] Particle system renderer.
 - [ ] Shaders for visualization.
-- [ ] Presentation scenarios.
+- [ ] Particle scenarios.
 - [ ] Presentation slides.
 - [ ] Project report. 
 
