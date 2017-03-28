@@ -21,3 +21,4 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Curl noise http://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph2007-curlnoise.pdf
 - Curl noise http://petewerner.blogspot.se/2015/02/intro-to-curl-noise.html
 - Visual example https://www.youtube.com/watch?v=asy7bWYmvRA
+- Particle system http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/
