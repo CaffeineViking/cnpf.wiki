@@ -22,3 +22,4 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Curl noise http://petewerner.blogspot.se/2015/02/intro-to-curl-noise.html
 - Visual example https://www.youtube.com/watch?v=asy7bWYmvRA
 - Particle system http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/
+- OpenGL - OpenCL Communication http://web.engr.oregonstate.edu/~mjb/cs475/Handouts/opencl.opengl.vbo.6pp.pdf
