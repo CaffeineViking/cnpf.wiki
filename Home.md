@@ -23,3 +23,4 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Visual example https://www.youtube.com/watch?v=asy7bWYmvRA
 - Particle system http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/
 - OpenGL - OpenCL Communication http://web.engr.oregonstate.edu/~mjb/cs475/Handouts/opencl.opengl.vbo.6pp.pdf
+- Example OpenGL / OpenCL https://github.com/9prady9/CLGLInterop/blob/master/examples/julia.cpp
