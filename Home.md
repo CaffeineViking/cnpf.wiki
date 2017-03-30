@@ -26,3 +26,4 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Example OpenGL / OpenCL https://github.com/9prady9/CLGLInterop/blob/master/examples/julia.cpp
 - Perlin noise http://flafla2.github.io/2014/08/09/perlinnoise.html
 - Simplex noise http://weber.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf
+- OpenCL C++ Wrapper docs https://www.khronos.org/registry/OpenCL/specs/opencl-cplusplus-1.2.pdf
