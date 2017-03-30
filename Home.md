@@ -24,3 +24,5 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Particle system http://www.opengl-tutorial.org/intermediate-tutorials/billboards-particles/particles-instancing/
 - OpenGL - OpenCL Communication http://web.engr.oregonstate.edu/~mjb/cs475/Handouts/opencl.opengl.vbo.6pp.pdf
 - Example OpenGL / OpenCL https://github.com/9prady9/CLGLInterop/blob/master/examples/julia.cpp
+- Perlin noise http://flafla2.github.io/2014/08/09/perlinnoise.html
+- Simplex noise http://weber.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf
