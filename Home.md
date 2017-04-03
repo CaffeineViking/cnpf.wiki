@@ -9,8 +9,8 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [ ] Simplex noise implementation.
 - [ ] 2D implementation of Curl noise.
 - [ ] 3D implementation of Curl noise.
-- [ ] Particle system.
-- [ ] Particle system renderer.
+- [x] Particle system.
+- [x] Particle system renderer.
 - [ ] Shaders for visualization.
 - [ ] Particle scenarios.
 - [ ] Presentation slides.
