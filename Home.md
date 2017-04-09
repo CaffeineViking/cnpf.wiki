@@ -6,9 +6,9 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [x] Basic OpenGL setup with GLEW and GLFW.
 - [ ] Interactivity.
 - [ ] GUI System.
-- [ ] Simplex noise implementation.
-- [ ] 2D implementation of Curl noise.
-- [ ] 3D implementation of Curl noise.
+- [x] Simplex noise implementation.
+- [x] 2D implementation of Curl noise.
+- [x] 3D implementation of Curl noise.
 - [x] Particle system.
 - [x] Particle system renderer.
 - [ ] Shaders for visualization.
