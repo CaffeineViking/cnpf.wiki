@@ -27,3 +27,4 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Perlin noise http://flafla2.github.io/2014/08/09/perlinnoise.html
 - Simplex noise http://weber.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf
 - OpenCL C++ Wrapper docs https://www.khronos.org/registry/OpenCL/specs/opencl-cplusplus-1.2.pdf
+- Curl noise on GPU https://github.com/kbladin/Curl_Noise/blob/master/shaders/point_cloud_programs/update_velocities_curl_noise.frag
