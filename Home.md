@@ -4,7 +4,7 @@ Here we store public information that doesn't fit into the readme, such as featu
 
 - [x] Project Build System.
 - [x] Basic OpenGL setup with GLEW and GLFW.
-- [ ] Interactivity.
+- [x] Interactivity.
 - [ ] GUI System.
 - [x] Simplex noise implementation.
 - [x] 2D implementation of Curl noise.
