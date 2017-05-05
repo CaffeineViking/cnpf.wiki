@@ -5,14 +5,16 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [x] Project Build System.
 - [x] Basic OpenGL setup with GLEW and GLFW.
 - [x] Interactivity.
-- [ ] GUI System.
+- [ ] GUI System (in progress)
 - [x] Simplex noise implementation.
 - [x] 2D implementation of Curl noise.
 - [x] 3D implementation of Curl noise.
 - [x] Particle system.
 - [x] Particle system renderer.
-- [ ] Shaders for visualization.
-- [ ] Particle scenarios.
+- [x] Shaders for visualization.
+- [ ] Any more cool shaders?
+- [x] Particle scenarios.
+- [ ] Field visualization.
 - [ ] Presentation slides.
 - [ ] Project report. 
 
@@ -28,3 +30,5 @@ Here we store public information that doesn't fit into the readme, such as featu
 - Simplex noise http://weber.itn.liu.se/~stegu/simplexnoise/simplexnoise.pdf
 - OpenCL C++ Wrapper docs https://www.khronos.org/registry/OpenCL/specs/opencl-cplusplus-1.2.pdf
 - Curl noise on GPU https://github.com/kbladin/Curl_Noise/blob/master/shaders/point_cloud_programs/update_velocities_curl_noise.frag
+- Visualizing Vector Fields: http://web.eng.ucsd.edu/~jschulze/publications/McQuinn2014.pdf
+- Texture Advection (for Fields): http://vis-web.informatik.uni-stuttgart.de/~weiskopf/publications/wscg04flow.pdf
