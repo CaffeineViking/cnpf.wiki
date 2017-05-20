@@ -5,7 +5,7 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [x] Project Build System.
 - [x] Basic OpenGL setup with GLEW and GLFW.
 - [x] Interactivity (camera & stuff).
-- [x] GUI System (in progress).
+- [x] GUI System (complete?).
 - [x] Simplex noise implementation.
 - [x] 2D implementation of Curl noise.
 - [x] 3D implementation of Curl noise.
@@ -14,7 +14,8 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [x] Shaders for visualization.
 - [ ] Any more cool shaders?
 - [x] Particle scenarios.
-- [x] Field visualization (partially)
+- [x] Field visualization.
+- [ ] Removed (c) images.
 - [ ] Presentation slides.
 - [ ] Project report. 
 
