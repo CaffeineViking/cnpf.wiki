@@ -15,7 +15,7 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [ ] Any more cool shaders?
 - [x] Particle scenarios.
 - [x] Field visualization.
-- [ ] Remove (C) images.
+- [ ] Remove (c) images.
 - [ ] Presentation slides.
 - [ ] Project report. 
 
