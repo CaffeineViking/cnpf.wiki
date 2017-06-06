@@ -12,12 +12,11 @@ Here we store public information that doesn't fit into the readme, such as featu
 - [x] Particle system.
 - [x] Particle system renderer.
 - [x] Shaders for visualization.
-- [ ] Any more cool shaders?
 - [x] Particle scenarios.
 - [x] Field visualization.
-- [ ] Remove (c) images.
-- [ ] Presentation slides.
-- [ ] Project report. 
+- [x] Remove (c) images.
+- [x] Presentation slides.
+- [x] Project report. 
 
 ## Reference Literature
 
